@@ -57,6 +57,19 @@
         }
       }
     </script>
+    <style>
+      .project-subtitle {
+        margin: 0;
+        padding-inline-start: 1.25em;
+        list-style-type: disc;
+        font-size: inherit;
+        font-weight: 400;
+      }
+
+      .project-subtitle > li::marker {
+        font-size: 0.7em;
+      }
+    </style>
   </head>
   <body>
     <main class="page">
@@ -92,8 +105,10 @@
 
           <ul class="paper-list" role="list">
             <li>
-              <strong>Agentic formalization in Lean</strong><br>
-              <small><a href="https://github.com/XinyuanXie-hub/lean-verification-template">a template for Palomar submissions</a></small><br>
+              <strong>Agentic formalization in Lean</strong>
+              <ul class="project-subtitle">
+                <li><a href="https://github.com/XinyuanXie-hub/lean-verification-template">a template for Palomar submissions</a></li>
+              </ul>
               <small>See examples <a href="https://github.com/XinyuanXie-hub/hamming-cube-inequalities" title="Sharp isoperimetric inequalities on the Hamming cube">here</a>, <a href="https://xinyuanxie-hub.github.io/cyclic-lsi-new/overview/" title="Heat transfer on finite cycles with Haonan Zhang">here</a> with <a href="https://sites.google.com/view/haonanzhangmathsearch-console/home">Haonan Zhang</a>, and <a href="https://github.com/XinyuanXie-hub/BooleanThreshold" title="Boolean threshold functions">here</a>, and more <a href="lean-verification/">here</a>.</small>
             </li>
             <li>
@@ -101,8 +116,10 @@
               <small>In <a href="https://github.com/XinyuanXie-hub/hamming-cube-inequalities">this repository</a>, we showed how an LLM paired with Lean can help derive a simpler proof of a sharp isoperimetric inequality on the Hamming cube, bypassing the original proof’s external software dependencies, whereas an LLM alone may circle around and essentially rephrase the same proof.</small>
             </li>
             <li>
-              <strong>Discrepancy between natural language and formal models</strong><br>
-              <small><a href="https://github.com/zeyi-xu/IndustryOR">IndustryOR Benchmark Revisit</a>, with <a href="https://zeyi-xu.github.io/">Zeyi Xu</a></small><br>
+              <strong>Discrepancy between natural language and formal models</strong>
+              <ul class="project-subtitle">
+                <li><a href="https://github.com/zeyi-xu/IndustryOR">IndustryOR Benchmark Revisit</a>, with <a href="https://zeyi-xu.github.io/">Zeyi Xu</a></li>
+              </ul>
               <small>We identify and correct discrepancies between the natural language descriptions and the intended optimization results in IndustryOR, a widely used benchmark in operations research.</small>
             </li>
           </ul>
